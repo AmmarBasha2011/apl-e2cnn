@@ -1,20 +1,20 @@
 {
-  "name": "e2cnn",
-  "package": "e2cnn",
-  "version": "1.0.0",
-  "title": "مكتبة e2cnn — مكتبة e2cnn للغة APL للغة APL",
-  "description": "مكتبة e2cnn للغة APL. كلمات عربية للغة APL تلف حزمة e2cnn.",
-  "entry": "e2cnn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "e2cnn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "e2cnn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-e2cnn"
+ "name": "e2cnn",
+ "package": "e2cnn",
+ "version": "1.0.0",
+ "title": "مكتبة e2cnn للغة APL",
+ "description": "مكتبة e2cnn للغة APL. كلمات عربية للغة APL تلف حزمة e2cnn.",
+ "entry": "e2cnn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "e2cnn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "e2cnn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-e2cnn"
 }
