@@ -3,7 +3,7 @@
  "package": "e2cnn",
  "version": "1.0.0",
  "title": "مكتبة e2cnn للغة APL",
- "description": "مكتبة e2cnn للغة APL. كلمات عربية للغة APL تلف حزمة e2cnn.",
+ "description": "شبكات التفافية مكافئة للدوران بأسماء عربية: فضاءات التماثل وأسس النوى.",
  "entry": "e2cnn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
